@@ -4,11 +4,11 @@ import NavbarLogo from "@/assets/image/Navbar.png";
 
 <template>
   <nav class="font-inter">
-    <div class="font-inter flex items-center justify-between p-5 shadow-2xs">
+    <div class="font-inter flex items-center md:flex-row flex-col justify-between p-3 shadow-2xs">
       <div>
         <img class="cursor-pointer w-30" :src="NavbarLogo" alt="Navbar Logo" />
       </div>
-      <div class="flex gap-7">
+      <div class="flex md:gap-7 gap-2 md:flex-row flex-col">
         <NuxtLink class="cursor-pointer relative group" to="/"
           >Home
           <span
@@ -41,11 +41,15 @@ import NavbarLogo from "@/assets/image/Navbar.png";
         </NuxtLink>
       </div>
       <div class="flex gap-2">
-        <button class="bg-honey p-1.5 w-28 rounded-md cursor-pointer">
+        <button
+          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold"
+        >
           Sign In
         </button>
-        <button class="bg-honey p-1.5 w-28 rounded-md cursor-pointer">
-          Sign Ip
+        <button
+          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold"
+        >
+          Sign Up
         </button>
       </div>
     </div>

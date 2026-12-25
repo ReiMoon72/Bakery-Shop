@@ -1,16 +1,17 @@
 <script setup lang="js">
 import PastryImage from "@/assets/image/Pastry.png";
+import CakeCategories from "~/component/CakeCategories.vue";
 </script>
 
 <template>
-  <header class="min-h-screen bg-vanilla p-3">
-    <div class="flex items-center justify-around">
+  <header class="min-h-screen bg-vanilla p-10">
+    <div class="flex items-center justify-around py-10 md:flex-row flex-col-reverse">
       <div class="flex flex-col gap-3">
-        <p class="text-3xl font-DMSerifDisplay"
-          >Your everyday bake cakes <br />
+        <p class="text-3xl font-DMSerifDisplay">
+          Your everyday bake cakes <br />
           to match your sweetest <br />
-          days</p
-        >
+          days
+        </p>
         <p class="text-[13px] font-inter">Order now to match you day</p>
         <div class="flex gap-2">
           <button
@@ -30,6 +31,10 @@ import PastryImage from "@/assets/image/Pastry.png";
       </div>
     </div>
   </header>
+
+  <main>
+    <CakeCategories />
+  </main>
 </template>
 
 <style scoped></style>
