@@ -1,6 +1,6 @@
 <template>
   <main class="p-2">
-    <div class="flex items-center justify-around">
+    <div class="flex items-center justify-around md:flex-row flex-col gap-2">
       <div class="flex flex-col gap-2">
         <b class="text-4xl font-DMSerifDisplay">Make it unique</b>
         <p class="font-inter text-[12px]">
@@ -12,7 +12,7 @@
           Design Your Own
         </button>
       </div>
-      <div class="p-10">
+      <div class="md:p-10 p-2">
         <img class="w-80 rounded-xl h-80" :src="BakeryImage" alt="" />
       </div>
     </div>

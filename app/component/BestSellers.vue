@@ -6,7 +6,7 @@
           <p class="text-3xl">Best Sellers</p>
         </header>
       </div>
-      <div class="flex justify-between items-center p-5">
+      <div class="flex justify-between items-center p-5 md:flex-row flex-col gap-2">
         <div
           class="bg-white p-2 w-fit rounded-md flex flex-col gap-1"
           v-for="p in productPlaceholder"
