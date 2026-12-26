@@ -2,6 +2,7 @@
 import PastryImage from "@/assets/image/Pastry.png";
 import BestSellers from "~/component/BestSellers.vue";
 import CakeCategories from "~/component/CakeCategories.vue";
+import MakeYourOwn from "~/component/MakeYourOwn.vue";
 </script>
 
 <template>
@@ -41,6 +42,10 @@ import CakeCategories from "~/component/CakeCategories.vue";
 
   <main>
     <BestSellers />
+  </main>
+
+  <main>
+    <MakeYourOwn />
   </main>
 </template>
 
