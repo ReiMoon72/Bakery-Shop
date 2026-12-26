@@ -1,11 +1,14 @@
 <script setup lang="js">
 import PastryImage from "@/assets/image/Pastry.png";
+import BestSellers from "~/component/BestSellers.vue";
 import CakeCategories from "~/component/CakeCategories.vue";
 </script>
 
 <template>
   <header class="min-h-screen bg-vanilla p-10">
-    <div class="flex items-center justify-around py-10 md:flex-row flex-col-reverse">
+    <div
+      class="flex items-center justify-around py-10 md:flex-row flex-col-reverse"
+    >
       <div class="flex flex-col gap-3">
         <p class="text-3xl font-DMSerifDisplay">
           Your everyday bake cakes <br />
@@ -34,6 +37,10 @@ import CakeCategories from "~/component/CakeCategories.vue";
 
   <main>
     <CakeCategories />
+  </main>
+
+  <main>
+    <BestSellers />
   </main>
 </template>
 
