@@ -4,7 +4,9 @@ import NavbarLogo from "@/assets/image/Navbar.png";
 
 <template>
   <nav class="font-inter">
-    <div class="font-inter flex items-center md:flex-row flex-col justify-between p-3 shadow-2xs">
+    <div
+      class="font-inter flex items-center md:flex-row flex-col justify-between p-3 shadow-2xs"
+    >
       <div>
         <img class="cursor-pointer w-30" :src="NavbarLogo" alt="Navbar Logo" />
       </div>
@@ -21,7 +23,7 @@ import NavbarLogo from "@/assets/image/Navbar.png";
             class="absolute bottom-0 left-0 h-[2px] w-0 bg-charcoal transition-all duration-300 ease-in-out group-hover:w-full"
           ></span
         ></NuxtLink>
-        <NuxtLink class="cursor-pointer relative group"
+        <NuxtLink class="cursor-pointer relative group" to="/CustomCakes"
           >Custom cakes
           <span
             class="absolute bottom-0 left-0 h-[2px] w-0 bg-charcoal transition-all duration-300 ease-in-out group-hover:w-full"
@@ -42,12 +44,12 @@ import NavbarLogo from "@/assets/image/Navbar.png";
       </div>
       <div class="flex gap-2">
         <button
-          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold"
+          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold hover:bg-yellow-400 duration-300"
         >
           Sign In
         </button>
         <button
-          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold"
+          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold hover:bg-yellow-400 duration-300"
         >
           Sign Up
         </button>
