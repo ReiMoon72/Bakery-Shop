@@ -29,7 +29,8 @@ import NavbarLogo from "@/assets/image/Navbar.png";
             class="absolute bottom-0 left-0 h-[2px] w-0 bg-charcoal transition-all duration-300 ease-in-out group-hover:w-full"
           ></span>
         </NuxtLink>
-        <NuxtLink class="cursor-pointer relative group"
+        <NuxtLink class="cursor-pointer relative group" 
+        to="/ShopCakes"
           >Shop cakes
           <span
             class="absolute bottom-0 left-0 h-[2px] w-0 bg-charcoal transition-all duration-300 ease-in-out group-hover:w-full"

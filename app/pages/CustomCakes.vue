@@ -16,10 +16,15 @@
       </div>
     </div>
   </header>
+
+  <main>
+    <CustomCakesImage />
+  </main>
 </template>
 
 <script setup lang="js">
 import ImagePlaceHolder from "@/assets/image/Finishing.png";
+import CustomCakesImage from "~/component/CustomCakesImage.vue";
 useHead({
   title: "Custom Cakes",
 });
