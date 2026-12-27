@@ -29,14 +29,13 @@ import NavbarLogo from "@/assets/image/Navbar.png";
             class="absolute bottom-0 left-0 h-[2px] w-0 bg-charcoal transition-all duration-300 ease-in-out group-hover:w-full"
           ></span>
         </NuxtLink>
-        <NuxtLink class="cursor-pointer relative group" 
-        to="/ShopCakes"
+        <NuxtLink class="cursor-pointer relative group" to="/ShopCakes"
           >Shop cakes
           <span
             class="absolute bottom-0 left-0 h-[2px] w-0 bg-charcoal transition-all duration-300 ease-in-out group-hover:w-full"
           ></span>
         </NuxtLink>
-        <NuxtLink class="cursor-pointer relative group"
+        <NuxtLink class="cursor-pointer relative group" to="/Contact"
           >Contact
           <span
             class="absolute bottom-0 left-0 h-[2px] w-0 bg-charcoal transition-all duration-300 ease-in-out group-hover:w-full"
@@ -44,16 +43,16 @@ import NavbarLogo from "@/assets/image/Navbar.png";
         </NuxtLink>
       </div>
       <div class="flex gap-2">
-        <button
-          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold hover:bg-yellow-400 duration-300"
+        <NuxtLink
+          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold hover:bg-yellow-400 duration-300 text-center"
+          to="/auth/SignIn"
+          >Sign In</NuxtLink
         >
-          Sign In
-        </button>
-        <button
-          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold hover:bg-yellow-400 duration-300"
+        <NuxtLink
+          class="bg-honey p-1.5 w-28 rounded-md cursor-pointer font-semibold hover:bg-yellow-400 duration-300 text-center"
+          to="/auth/SignUp"
+          >Sign Up</NuxtLink
         >
-          Sign Up
-        </button>
       </div>
     </div>
 
