@@ -55,6 +55,8 @@ export const productBrowings = defineStore("broseStore", () => {
 
   const productSelected = ref("All");
 
+  //This is the filter area, when the button click a specific category, this will find all the related to it in the
+  //Array of object.
   const productFiltering = computed(() => {
     if (productSelected.value === "All") {
       return productsCategory.value;
