@@ -16,19 +16,35 @@
           <!--Form Area-->
           <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Full name</label>
-            <input type="text" class="border p-1.5 rounded-md" />
+            <input
+              v-model="userFullName"
+              type="text"
+              class="border p-1.5 rounded-md"
+            />
           </div>
           <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Email</label>
-            <input type="Email" class="border p-1.5 rounded-md" />
+            <input
+              v-model="userEmail"
+              type="Email"
+              class="border p-1.5 rounded-md"
+            />
           </div>
           <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Password</label>
-            <input type="text" class="border p-1.5 rounded-md" />
+            <input
+              v-model="userPassword"
+              type="password"
+              class="border p-1.5 rounded-md"
+            />
           </div>
           <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Confirm Pasword</label>
-            <input type="text" class="border p-1.5 rounded-md" />
+            <input
+              v-model="confirmPassword"
+              type="text"
+              class="border p-1.5 rounded-md"
+            />
           </div>
           <div>
             <input
@@ -59,12 +75,48 @@
 
 <script setup lang="js">
 import ImagePlace from "@/assets/image/AuthImage.png";
+import { userSignUp } from "@/store/signUpUser";
+
 definePageMeta({
   layout: "auth-layout",
 });
 useHead({
-  title: "Sign Up",
+  title: "Sign In",
 });
 
 const aggreementCheckbox = ref(false);
+const userPinia = userSignUp();
+const userFullName = ref("");
+const userEmail = ref("");
+const userPassword = ref("");
+const confirmPassword = ref("");
+
+const signupForm = async () => {
+  if (userPassword.value !== confirmPassword.value) {
+    alert("Password Mismatch");
+    return;
+  }
+
+  if (!aggreementCheckbox) {
+    alert("Please accept the Terms and Privacy Policy");
+    return;
+  }
+  
+  if (userPassword.value.length < 8) {
+    alert("Password must be at least 8 characters");
+    return;
+  }
+
+  try {
+    const dataResponse = await userPinia.signUpUserData({
+      userFullName: userFullName.value,
+      userEmail: userEmail.value,
+      userPassword: userPassword.value,
+    });
+
+    navigateTo("/");
+  } catch (error) {
+    console.log("Error, Sign Up Failed");
+  }
+};
 </script>

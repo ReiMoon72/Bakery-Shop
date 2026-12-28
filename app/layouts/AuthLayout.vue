@@ -11,14 +11,14 @@
           <NuxtLink
             class="cursor-pointer p-1.5 w-30 text-center rounded-md duration-500 ease-in-out"
             active-class="bg-white"
-            to="/auth/SignIn"
-            >Sign In</NuxtLink
+            to="/auth/SignUp"
+            >Sign Up</NuxtLink
           >
           <NuxtLink
             class="cursor-pointer p-1.5 w-30 text-center rounded-md duration-500 ease-in-out"
             active-class="bg-white"
-            to="/auth/SignUp"
-            >Sign Up</NuxtLink
+            to="/auth/SignIn"
+            >Sign In</NuxtLink
           >
         </div>
       </div>

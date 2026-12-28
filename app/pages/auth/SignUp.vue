@@ -59,6 +59,6 @@ definePageMeta({
   layout: "auth-layout",
 });
 useHead({
-  title: "Sign In",
+  title: "Sign Up",
 });
 </script>
