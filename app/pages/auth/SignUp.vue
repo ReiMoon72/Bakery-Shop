@@ -6,7 +6,7 @@
       <div>
         <img class="rounded-xl w-95" :src="ImagePlace" alt="" />
       </div>
-      <form class="w-120" @submit.prevent="signupForm">
+      <form class="w-120" @submit.prevent="loginFormButton">
         <div class="flex flex-col gap-[26px] p-5 items-center">
           <!--Header-->
           <div class="flex flex-col gap-2">
@@ -21,6 +21,7 @@
             <label class="font-semibold">Email</label>
             <input
               type="Email"
+              v-model="userEmail"
               class="border p-2 w-full rounded-md"
               placeholder="youremail@gmail.com"
             />
@@ -30,8 +31,13 @@
             <input
               type="text"
               class="border p-2 w-full rounded-md"
+              v-model="userPassword"
               placeholder="Enter your password"
             />
+          </div>
+          <!--Error Message-->
+          <div class="mr-auto text-red-700" v-if="errorMessage">
+            <p>{{}}</p>
           </div>
           <div class="mr-auto">
             <button class="cursor-pointer underline-offset-3 underline">
@@ -53,12 +59,47 @@
 </template>
 
 <script setup lang="js">
+/*
+User / Admin side logging in and auth are now 100% working, just need to review how the code in the backend work because
+i didn't read that properly and need to take some lesson how to fetch the datas in the database from database -> backend -> front-end.
+
+Again Will review the code for the backend tommorow.
+*/
 import ImagePlace from "@/assets/image/AuthImage.png";
 import ImageHeader from "@/assets/image/SignUpImage.png";
+import { UserLogin } from "@/store/UserloginPinia";
 definePageMeta({
   layout: "auth-layout",
 });
 useHead({
   title: "Sign Up",
 });
+
+const userLoggingIn = UserLogin();
+const userEmail = ref("");
+const userPassword = ref("");
+const errorMessage = ref("");
+
+const loginFormButton = async () => {
+  errorMessage.value = "";
+  try {
+    await userLoggingIn.loginUserData({
+      userEmail: userEmail.value,
+      userPassword: userPassword.value,
+    });
+
+    const userRoles = userLoggingIn.userRole.role;
+
+    if (userRoles === "user") {
+      await navigateTo("/user");
+    } else if (userRoles === "admini") {
+      await navigateTo("/admin/index");
+    } else {
+      errorMessage.value = "Invalid Credencial Role.";
+    }
+  } catch (error) {
+    errorMessage.value =
+      error.data?.statusMessage || "Login failed. Please try again.";
+  }
+};
 </script>

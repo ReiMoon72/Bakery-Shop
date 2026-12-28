@@ -7,7 +7,7 @@ import Pastries from "@/assets/image/Pastries.png";
 /*
 TODO: Tommorrow will do the 2 more section in the Home page.
 Which is the Best Sellers and the Making your own cakes.
-
+DONE!
 */
 </script>
 

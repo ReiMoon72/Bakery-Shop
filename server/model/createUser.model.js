@@ -21,7 +21,7 @@ export async function createUsersData(userFullName, userEmail, userPassword) {
     `INSERT INTO users (username, password, email)
     VALUES (?, ?, ?)
     `,
-    [userFullName, userEmail, userPassword],
+    [userFullName, userPassword, userEmail],
   );
 
   return insertedDatas.insertId;
