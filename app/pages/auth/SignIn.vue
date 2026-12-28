@@ -14,25 +14,29 @@
             <p class="text-[12px]">Order and track your cakes easily.</p>
           </div>
           <!--Form Area-->
-          <div class="flex flex-col gap-1">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Full name</label>
-            <input type="text" class="border p-1.5 w-70 rounded-md" />
+            <input type="text" class="border p-1.5 rounded-md" />
           </div>
-          <div class="flex flex-col gap-1">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Email</label>
-            <input type="Email" class="border p-1.5 w-70 rounded-md" />
+            <input type="Email" class="border p-1.5 rounded-md" />
           </div>
-          <div class="flex flex-col gap-1">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Password</label>
-            <input type="text" class="border p-1.5 w-70 rounded-md" />
+            <input type="text" class="border p-1.5 rounded-md" />
           </div>
-          <div class="flex flex-col gap-1">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Confirm Pasword</label>
-            <input type="text" class="border p-1.5 w-70 rounded-md" />
+            <input type="text" class="border p-1.5 rounded-md" />
           </div>
           <div>
-            <input class="cursor-pointer" v-model="aggreementCheckbox" type="checkbox" /> I agree to
-            the Terms and Privacy Policy
+            <input
+              class="cursor-pointer"
+              v-model="aggreementCheckbox"
+              type="checkbox"
+            />
+            I agree to the Terms and Privacy Policy
           </div>
           <div>
             <button
