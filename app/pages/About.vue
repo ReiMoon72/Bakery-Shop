@@ -31,7 +31,7 @@
 
 <script setup lang="js">
 import AboutImage from "@/assets/image/AboutImage.png";
-import AboutPeak from "~/component/AboutPeak.vue";
+import AboutPeak from "~/components/AboutPeak.vue";
 useHead({
   title: "About",
 });

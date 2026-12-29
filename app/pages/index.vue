@@ -1,8 +1,8 @@
 <script setup lang="js">
 import PastryImage from "@/assets/image/Pastry.png";
-import BestSellers from "~/component/BestSellers.vue";
-import CakeCategories from "~/component/CakeCategories.vue";
-import MakeYourOwn from "~/component/MakeYourOwn.vue";
+import BestSellers from "~/components/BestSellers.vue";
+import CakeCategories from "~/components/CakeCategories.vue";
+import MakeYourOwn from "~/components/MakeYourOwn.vue";
 
 useHead({
   title: "Home"

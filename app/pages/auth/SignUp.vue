@@ -49,7 +49,7 @@
               class="duration-300 ease-in-out bg-honey w-full p-2 rounded-md font-semibold cursor-pointer"
               type="submit"
             >
-              Create account
+              {{ userLoggingIn.isLoading ? "Logging In..." : "Log In" }}
             </button>
           </div>
         </div>

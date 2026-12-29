@@ -18,7 +18,7 @@
 </template>
 
 <script setup lang="js">
-import ContactFrom from '~/component/ContactFrom.vue';
+import ContactFrom from '~/components/ContactFrom.vue';
 
 useHead({
   title: "Contact",

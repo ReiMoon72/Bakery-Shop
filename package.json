@@ -10,6 +10,8 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@iconify/vue": "^5.0.6",
+    "@nuxt/icon": "^2.6.5",
     "@pinia/nuxt": "^1.0.4",
     "@tailwindcss/vite": "^4.3.5",
     "bcryptjs": "^3.0.3",
@@ -23,5 +25,10 @@
   },
   "overrides": {
     "minimatch": "^11.0.8"
+  },
+  "devDependencies": {
+    "@iconify-json/heroicons": "^1.2.3",
+    "@iconify-json/uil": "^1.2.4",
+    "@nuxt/devtools": "^4.4.0"
   }
 }

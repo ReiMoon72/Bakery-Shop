@@ -24,7 +24,7 @@
 
 <script setup lang="js">
 import ImagePlaceHolder from "@/assets/image/Finishing.png";
-import CustomCakesImage from "~/component/CustomCakesImage.vue";
+import CustomCakesImage from "~/components/CustomCakesImage.vue";
 useHead({
   title: "Custom Cakes",
 });

@@ -1,13 +1,22 @@
 <template>
-  <p>UserIDe</p>
+  <header class="font-inter p-2 max-h-screen bg-vanilla">
+    <div class="p-7 flex flex-col gap-2">
+      <p class="font-DMSerifDisplay text-4xl">Welcome back, [Name]</p>
+      <p class="text-[12px]">What are we celebrating next?</p>
+    </div>
+
+    <main>
+      <ContainerCards />
+    </main>
+  </header>
 </template>
 
 <script setup lang="js">
 useHead({
-  title: "Home"
-})
+  title: "Home",
+});
 
 definePageMeta({
-  layout: "user-side-layout"
-})
+  layout: "user-side-layout",
+});
 </script>

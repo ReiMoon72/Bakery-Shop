@@ -7,7 +7,6 @@ export async function userSignInService(userFullName, userEmail, userPassword) {
   const config = useRuntimeConfig();
 
   //Checking the email if existin
-
   const userExist = await checkUserFind(userEmail);
   if (userExist) {
     throw new Error("Email & User already existing.");

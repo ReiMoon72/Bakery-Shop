@@ -2,7 +2,20 @@
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineNuxtConfig({
-  modules: ["@pinia/nuxt"],
+pages: {
+  pattern: ['**/*.vue', "!**/components/**"]
+},
+
+  components: [
+    "~/components",
+    {
+      path: "~/pages",
+      pattern: "**/components/**",
+      pathPrefix: false,
+    },
+  ],
+
+  modules: ["@pinia/nuxt", "@nuxt/icon"],
 
   runtimeConfig: {
     dbHost: process.env.DB_HOST,

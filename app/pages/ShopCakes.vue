@@ -40,7 +40,7 @@
 </template>
 
 <script setup lang="js">
-import CakesComponents from "~/component/CakesComponents.vue";
+import CakesComponents from "~/components/CakesComponents.vue";
 import { productBrowings } from "~/store/BrowseProducts";
 
 const productStore = productBrowings();
