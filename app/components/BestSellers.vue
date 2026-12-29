@@ -37,7 +37,6 @@ Need to be finish today.
 */
 
 //This array with object is just a placeholder and will change when the backend and the database are implemented.
-
 const productPlaceholder = ref([
   {
     id: 1,

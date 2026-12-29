@@ -4,11 +4,14 @@
       <p class="font-DMSerifDisplay text-4xl">Welcome back, [Name]</p>
       <p class="text-[12px]">What are we celebrating next?</p>
     </div>
-
     <main>
       <ContainerCards />
     </main>
   </header>
+
+  <main>
+    <UserFeaturedCakes />
+  </main>
 </template>
 
 <script setup lang="js">

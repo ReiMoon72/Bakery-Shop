@@ -29,7 +29,7 @@
           <div class="flex flex-col gap-1 w-full">
             <label class="font-semibold">Password</label>
             <input
-              type="text"
+              type="password"
               class="border p-2 w-full rounded-md"
               v-model="userPassword"
               placeholder="Enter your password"
