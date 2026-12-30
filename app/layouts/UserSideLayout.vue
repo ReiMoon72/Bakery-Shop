@@ -8,7 +8,7 @@
         <!--Navigation links-->
         <div class="flex gap-5">
           <NuxtLink to="/user">Home</NuxtLink>
-          <NuxtLink>Shop cakes</NuxtLink>
+          <NuxtLink to="/user/cakeshop">Shop cakes</NuxtLink>
           <NuxtLink>Custom cake</NuxtLink>
           <NuxtLink>My orders</NuxtLink>
         </div>
