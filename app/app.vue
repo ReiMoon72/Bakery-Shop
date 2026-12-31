@@ -1,4 +1,6 @@
-<script setup lang="js"></script>
+<script setup lang="js">
+//Happy New Year - Dev Rei
+</script>
 
 <template>
   <div>
