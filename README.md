@@ -16,6 +16,7 @@ A modern and user-friendly bakery website where customers can explore, select, a
 - **Nuxt** – Application framework built on Vue.js.
 - **Nitro** – Backend server engine for handling API routes and server-side operations.
 - **Tailwind CSS** – Utility-first CSS framework for styling and responsive design.
+- MySQL – Relational database management system for storing and managing application data.
 
 ## 🚧 Future Improvements
 
