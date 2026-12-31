@@ -1,76 +1,29 @@
-# Nuxt Minimal Starter
+# 🍰 Bakery Cake Website
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A modern and user-friendly bakery website where customers can explore, select, and customize cakes for their special occasions. The platform allows customers to browse available cake designs, book their preferred cakes, and create personalized orders based on their own ideas and preferences.
 
-## Setup
+## ✨ Features
 
-Make sure to install dependencies:
+- **Cake Selection** – Browse and choose from a variety of available cakes and designs.
+- **Cake Booking** – Book your preferred cakes for birthdays, celebrations, and other special occasions.
+- **Custom Cake Orders** – Personalize your cake with your own ideas, designs, flavors, and preferences.
+- **User-Friendly Interface** – Enjoy a clean, responsive, and easy-to-navigate website.
+- **Future Online Payment Integration** – Online payment functionality is planned for a future update. Currently, the website does not support online transactions.
 
-```bash
-# npm
-npm install
+## 🛠️ Tech Stack
 
-# pnpm
-pnpm install
+- **Vue.js** – Frontend JavaScript framework.
+- **Nuxt** – Application framework built on Vue.js.
+- **Nitro** – Backend server engine for handling API routes and server-side operations.
+- **Tailwind CSS** – Utility-first CSS framework for styling and responsive design.
 
-# yarn
-yarn install
+## 🚧 Future Improvements
 
-# bun
-bun install
-```
+- Online payment integration (e.g., Stripe or other payment providers).
+- Order tracking and booking management.
+- More cake customization options.
+- Improved customer account and order management.
 
-## Development Server
+## 📌 Project Status
 
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
-# Bakery-Shop
+Currently under development. New features and improvements will be added as the project progresses.
