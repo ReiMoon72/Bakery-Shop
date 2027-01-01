@@ -1,12 +1,12 @@
 <template>
   <main
-    class="font-inter bg-vanilla w-fit rounded-md p-2 m-auto max-h-screen rounded-xl"
+    class="font-inter bg-vanilla md:w-fit p-2 m-auto max-h-screen rounded-xl"
   >
-    <div class="flex justify-center">
+    <div class="flex justify-center md:flex-row flex-col">
       <div>
-        <img class="rounded-xl w-95" :src="ImagePlace" alt="" />
+        <img class="rounded-xl w-95 hidden md:flex" :src="ImagePlace" alt="" />
       </div>
-      <form class="w-120" @submit.prevent="loginFormButton">
+      <form class="md:w-120 w-fit" @submit.prevent="loginFormButton">
         <div class="flex flex-col gap-[26px] p-5 items-center">
           <!--Header-->
           <div class="flex flex-col gap-2">
@@ -22,7 +22,7 @@
             <input
               type="Email"
               v-model="userEmail"
-              class="border p-2 w-full rounded-md"
+              class="border p-2 md:w-full w-78 rounded-md"
               placeholder="youremail@gmail.com"
             />
           </div>
@@ -30,7 +30,7 @@
             <label class="font-semibold">Password</label>
             <input
               type="password"
-              class="border p-2 w-full rounded-md"
+              class="border p-2 md:w-full w-78 rounded-md"
               v-model="userPassword"
               placeholder="Enter your password"
             />
@@ -46,7 +46,7 @@
           </div>
           <div class="w-full">
             <button
-              class="duration-300 ease-in-out bg-honey w-full p-2 rounded-md font-semibold cursor-pointer"
+              class="duration-300 ease-in-out bg-honey md:w-full w-78 p-2 rounded-md font-semibold cursor-pointer"
               type="submit"
             >
               {{ userLoggingIn.isLoading ? "Logging In..." : "Log In" }}
@@ -64,6 +64,7 @@ User / Admin side logging in and auth are now 100% working, just need to review 
 i didn't read that properly and need to take some lesson how to fetch the datas in the database from database -> backend -> front-end.
 
 Again Will review the code for the backend tommorow.
+-Review Now okey
 */
 import ImagePlace from "@/assets/image/AuthImage.png";
 import ImageHeader from "@/assets/image/SignUpImage.png";

@@ -1,6 +1,6 @@
 <template>
   <main class="font-inter p-2">
-    <div class="flex justify-between items-center">
+    <div class="flex justify-between items-center md:flex-row flex-col gap-2">
       <!--Custom cakes-->
       <div class="bg-white p-4 rounded-md w-fit flex flex-col gap-1">
         <b class="text-[18px]">Design your cake</b>

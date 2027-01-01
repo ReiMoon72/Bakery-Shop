@@ -1,20 +1,29 @@
 <template>
   <div>
     <nav class="font-inter">
-      <div class="flex justify-between items-center p-3">
+      <div class="flex justify-between items-center p-3 md:flex-row flex-col">
         <div>
           <img class="w-35 cursor-pointer" :src="UserNavbarImage" alt="" />
         </div>
         <!--Navigation links-->
-        <div class="flex gap-5">
+        <div class="flex gap-5 md:flex-row flex-col">
           <NuxtLink to="/user">Home</NuxtLink>
           <NuxtLink to="/user/cakeshop">Shop cakes</NuxtLink>
           <NuxtLink>Custom cake</NuxtLink>
           <NuxtLink>My orders</NuxtLink>
         </div>
         <div class="p-2">
-          <button class="flex items-center gap-2 cursor-pointer">
-            [Name] <Icon name="heroicons:arrow-up" size="20" />
+          <button
+            class="flex items-center gap-2 cursor-pointer"
+            @click="openDropDownButton"
+          >
+            {{ userLoginName.userRole?.userFullName ?? "Loading..." }}
+            <Icon
+              class="duration-200 transition-transform"
+              :class="dropDownMenu ? 'rotate-180' : ''"
+              name="heroicons:arrow-up"
+              size="20"
+            />
           </button>
         </div>
       </div>
@@ -22,7 +31,8 @@
 
     <!--Drop Down-->
     <div
-      class="absolute bg-charcoal text-white w-40 top-[80px] right-1 rounded-md"
+      class="absolute bg-charcoal text-white w-40 md:top-[80px] top-[300px] right-1 md:right-1 rounded-md"
+      v-show="dropDownMenu"
     >
       <div class="flex flex-col gap-2 justify-baseline items-baseline p-2">
         <button class="cursor-pointer">Setting</button>
@@ -45,8 +55,15 @@
 <script setup lang="js">
 import UserNavbarImage from "@/assets/image/Navbar.png";
 import { userLogoutAccount } from "@/store/UserLogout";
-const logoutUser = userLogoutAccount();
+import { UserLogin } from "@/store/UserloginPinia";
 
+const userLoginName = UserLogin();
+const logoutUser = userLogoutAccount();
+const dropDownMenu = ref(false);
+
+const openDropDownButton = () => {
+  dropDownMenu.value = !dropDownMenu.value;
+};
 const userLogoutButton = async () => {
   try {
     await logoutUser.logout();
@@ -56,4 +73,8 @@ const userLogoutButton = async () => {
     console.log("Error Happened", error);
   }
 };
+
+onMounted(async () => {
+  await userLoginName.fetchCurrentUser();
+});
 </script>

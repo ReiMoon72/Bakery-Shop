@@ -2,6 +2,19 @@ export const UserLogin = defineStore("login", () => {
   const userRole = ref(null);
   const isLoading = ref(false);
 
+  async function fetchCurrentUser() {
+    try {
+      const usernameResponse = await $fetch("/api/auth/userNameFetch");
+
+      userRole.value = usernameResponse.user;
+
+      return usernameResponse.user;
+    } catch (error) {
+      userRole.value = null;
+      return null;
+    }
+  }
+
   async function loginUserData(fData) {
     isLoading.value = true;
 
@@ -20,6 +33,7 @@ export const UserLogin = defineStore("login", () => {
   }
 
   return {
+    fetchCurrentUser,
     userRole,
     isLoading,
     loginUserData,

@@ -2,9 +2,9 @@
   <main
     class="font-inter bg-vanilla w-fit rounded-md p-2 m-auto max-h-screen rounded-xl"
   >
-    <div class="flex justify-center">
+    <div class="flex justify-center md:flex-row flex-col">
       <div>
-        <img class="rounded-xl w-95" :src="ImagePlace" alt="" />
+        <img class="rounded-xl w-95 hidden md:flex" :src="ImagePlace" alt="" />
       </div>
       <form @submit.prevent="signupForm">
         <div class="flex flex-col gap-[26px] p-5">
@@ -57,6 +57,7 @@
           <div>
             <button
               class="duration-300 ease-in-out"
+              :disabled="userPinia.loader"
               type="submit"
               :class="
                 aggreementCheckbox
@@ -101,7 +102,7 @@ const signupForm = async () => {
     alert("Please accept the Terms and Privacy Policy");
     return;
   }
-  
+
   if (userPassword.value.length < 8) {
     alert("Password must be at least 8 characters");
     return;
