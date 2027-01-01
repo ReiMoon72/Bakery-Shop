@@ -9,7 +9,7 @@
         <div class="flex gap-5 md:flex-row flex-col">
           <NuxtLink to="/user">Home</NuxtLink>
           <NuxtLink to="/user/cakeshop">Shop cakes</NuxtLink>
-          <NuxtLink>Custom cake</NuxtLink>
+          <NuxtLink to="/user/customcakes">Custom cake</NuxtLink>
           <NuxtLink>My orders</NuxtLink>
         </div>
         <div class="p-2">
