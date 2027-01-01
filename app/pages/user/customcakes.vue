@@ -15,6 +15,14 @@
   <main class="max-h-screen bg-vanilla">
     <AllCustomCakes />
   </main>
+
+  <main>
+    <CustomerFeedbacks />
+  </main>
+
+  <main>
+    <CustomCakesInvitation />
+  </main>
 </template>
 
 <script setup lang="js">

@@ -15,7 +15,8 @@ pages: {
     },
   ],
 
-  modules: ["@pinia/nuxt", "@nuxt/icon"],
+  modules: ["@pinia/nuxt", "@nuxt/icon", '@nuxt/fonts',
+],
 
   runtimeConfig: {
     dbHost: process.env.DB_HOST,

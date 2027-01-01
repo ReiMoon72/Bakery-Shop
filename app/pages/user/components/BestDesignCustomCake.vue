@@ -3,7 +3,7 @@
     <p>Our 3 best design</p>
   </header>
 
-  <main class="font-inter p-2">
+  <main class="font-inter p-2 pb-5">
     <div class="flex justify-around items-center md:flex-row flex-col gap-2">
       <div class="flex flex-col gap-1" v-for="p in bestCustomCakes" :key="p.id">
         <img class="w-60 rounded-md" :src="p.image" :alt="p.text" />
