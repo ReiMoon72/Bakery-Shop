@@ -1,5 +1,5 @@
 import jwt from "jsonwebtoken";
-import { getUsername } from "../model/FetchUserName.js";
+import { getUsername } from "../model/FetchUserName.model.js";
 
 export async function fetchUsernameDatabase(token) {
   const config = useRuntimeConfig();
@@ -15,13 +15,13 @@ export async function fetchUsernameDatabase(token) {
   const userNameFetch = await getUsername(tokenDecoded.id);
 
   if (!userNameFetch) {
-    throw new Error("User not found in the database.");
+    throw new Error("USER_NOT_FOUND");
   }
 
   return {
     user_id: userNameFetch.user_id,
-    userFullname: userNameFetch.user_id,
-    userEmail: userNameFetch.userEmail,
+    userFullname: userNameFetch.username,
+    userEmail: userNameFetch.email,
     role: userNameFetch.role,
   };
 }

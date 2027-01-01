@@ -10,6 +10,8 @@ export const UserLogin = defineStore("login", () => {
 
       return usernameResponse.user;
     } catch (error) {
+      console.error("FETCH USER ERROR:", error);
+
       userRole.value = null;
       return null;
     }

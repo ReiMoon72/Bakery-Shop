@@ -5,7 +5,7 @@ export async function getFetchUsernameUser(event) {
   const tokens = getCookie(event, "authen_tokens");
 
   if (!tokens) {
-    createError({
+    throw createError({
       statusCode: 401,
       statusMessage: "You are not logged in.",
     });

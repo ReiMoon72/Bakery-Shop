@@ -17,7 +17,7 @@
             class="flex items-center gap-2 cursor-pointer"
             @click="openDropDownButton"
           >
-            {{ userLoginName.userRole?.userFullName ?? "Loading..." }}
+            {{ userLoginName.userRole?.userFullname ?? "Loading..." }}
             <Icon
               class="duration-200 transition-transform"
               :class="dropDownMenu ? 'rotate-180' : ''"
