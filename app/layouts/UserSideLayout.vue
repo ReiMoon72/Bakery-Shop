@@ -10,7 +10,7 @@
           <NuxtLink to="/user">Home</NuxtLink>
           <NuxtLink to="/user/cakeshop">Shop cakes</NuxtLink>
           <NuxtLink to="/user/customcakes">Custom cake</NuxtLink>
-          <NuxtLink>My orders</NuxtLink>
+          <NuxtLink to="/user/myorders">My orders</NuxtLink>
         </div>
         <div class="p-2">
           <button
